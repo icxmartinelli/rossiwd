@@ -1,0 +1,126 @@
+/* sem: tag HTML;
+           com '.': classe;
+           com '#': id;
+        */
+
+* {
+    font-family: "Myriad Pro", "Myriad", "Open Sans", "PT Sans", "Noto Sans", "Liberation Sans", "Nimbus Sans L", Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-transform: uppercase;
+    /*font-weight: 700; */
+}
+
+.azul-escuro-rossiwd {
+    color: #184567;
+}
+
+.bg-azul-escuro-rossiwd {
+    background-color: #184567;
+    border-color: #184567;
+    color: white;
+}
+
+.azul-claro-rossiwd {
+    color: #2570A7;
+}
+
+.bg-azul-claro-rossiwd {
+    background-color: #2570A7;
+    border-color: #2570A7;
+    color: white;
+}
+
+.cinza-escuro-rossiwd {
+    color: #3C3C3B;
+}
+
+.bg-cinza-escuro-rossiwd {
+    background-color: #3C3C3B;
+    border-color: #3C3C3B;
+    color: white;
+}
+
+.cinza-claro-rossiwd {
+    color: #706F6F;
+}
+
+.bg-cinza-claro-rossiwd {
+    background-color: #706F6F;
+    border-color: #706F6F;
+    color: white;
+}
+
+.gradiente-rossiwd {
+    background: #2570A7;
+    background: -webkit-linear-gradient(35deg, #184567, #2570a7);
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(35deg, #184567, #2570a7);
+    color: white;
+
+    a {
+        color: white;
+    }
+
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+.bg-w-rossiwd {
+    min-height: 1080px;
+    min-width: 1920px;
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    background-image: url("/imagens/logo/logo-w.png");
+    background-size: 100% 100%;
+}
+
+#logo-rossiwd {
+    height: 20px;
+}
+
+@media(max-width: 767px) {
+    .top-40 {
+        top: 40%;
+    }
+
+    #introducao {
+        text-align: center;
+    }
+
+    #icones-sociais {
+        .bi {
+            font-size: 200%;
+        }
+    }
+}
+
+@media(max-width: 991px) {
+    #mockup {
+        text-align: center;
+    }
+}
+
+#icones-sociais {
+    .bi {
+        font-size: 300%;
+        --bs-icon-link-transform: translate3d(0, -.250rem, 0);
+    }
+}
+
+#numeros {
+
+    .bi,
+    .h3 {
+        font-size: 400%;
+    }
+}
